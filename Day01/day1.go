@@ -12,7 +12,7 @@ import (
 
 func main() {
 	fmt.Println("AoC Day 1: Part 1")
-	fileStrings := fileToString("./index.txt", true)
+	fileStrings := fileToString("./input.txt", true)
 
 	//// Testcases
 	//part1(fileStrings) // [76, 57, 43] -> 186276
